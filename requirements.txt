@@ -1,0 +1,6 @@
+# Core library (tracer/storage/anomaly) has zero third-party dependencies
+# -- pure Python + the standard library's sqlite3. These are only needed
+# for the dashboard and tests.
+pytest==9.1.1
+streamlit==1.62.0
+pandas==3.0.2
